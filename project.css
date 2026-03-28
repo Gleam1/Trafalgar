@@ -1,0 +1,482 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+*{
+    margin: 0;padding: 0;box-sizing: border-box;
+    font-family: Mulish, sans-serif;
+}
+
+body{
+    padding: 30px 150px; 
+}
+header{
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+}
+ul{
+    display: flex;
+    justify-content: space-around;
+    gap: 25px; list-style: none; 
+}
+a{
+    text-decoration: none;
+}
+.menu{
+    display: none;
+}
+.home{
+    color: #1F1534; font-weight: bold;
+}
+.find,.test,.about,.app{
+    color: #7D7987;
+}
+.first-hero{
+    display: flex;
+    align-items: center; justify-content: space-between; margin-top: 4rem;
+    gap: 10px;
+}
+    
+.div-hero{
+    display: flex;flex-direction: column;
+    justify-content: space-between;
+    padding-bottom: 15rem; gap: 10px;
+}
+h1{
+     font-weight: bold;width: 400px;font-size: 40px;
+
+}
+p{
+    font-size: 15px;width: 415px;
+    color: #7D7987;line-height: 1.5;
+}
+.hero-btn{
+    margin-top: 1rem;
+    padding: 10px 10px; width: 35%;
+    background-color: #458FF6;border: none;border-radius: 999px;
+    font-size: 14px;color: white;cursor: pointer;border: 1.5px solid;
+}
+.hero-btn:hover{
+    background-color: aqua;color: rgb(34, 37, 37);
+    transition: all 0.3s ease;
+}
+.img{
+    width: 550px;
+    height: auto;
+    padding-bottom: 10rem; 
+}
+.first-hero{
+    position: relative;
+}
+.design{
+    position: absolute;
+    top: 9rem;;left: 0;
+    width: 4%;
+}
+.Second-header{
+    display: flex;
+    align-items: center;justify-content: center;text-align: center;
+    gap: 30px;
+}
+.Second-p{
+    width: 850px; padding-top: 2rem;
+}
+h2{
+    text-align:center;
+    position: relative;
+}
+h2::after{
+    content:"";
+    width: 45px;
+    height: 1.5px;
+    display: block;
+    margin: 20px auto 0; 
+    background-color: #000;
+}
+.Second-hero{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 5rem;
+    gap: 35px;
+    place-items: center;
+    padding-left: 2.5rem;
+}
+.Second-hero p{
+    width: 150px;font-size: 12px;
+
+}
+.Second-hero h3{
+    font-size: 16px;padding-bottom: 10px;
+}
+.Second-hero img{
+    padding-bottom: 3rem;
+}
+.Second-hero div{
+    width: 250px;
+    background-color: #fafafa;
+    height: auto;
+    padding: 30px 30px;
+    border-radius: 30px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.Second-btn{
+    width: 20%;border-radius: 999px; padding: 10px;
+    background-color: transparent;border-color: #458FF6;
+    margin-top: 4rem;color: #458FF6;
+    margin-left: 405px;cursor: pointer;border: 1.5px solid;
+}
+.Second-btn:hover{
+    background-color: #458FF6;color: azure;
+    transition: all 0.3s ease;
+}
+
+.Second-hero{
+    position: relative;
+    z-index: 1;
+}
+.vector{
+    position: absolute;
+    left: 0;
+    top: 59rem;
+    width: 50%;
+    height: auto;
+    opacity: 62%;
+}
+.element{
+    position: absolute;
+    right: 8rem;
+    top: 75rem;
+}
+.Third-hero{
+    display: flex;
+    align-items: center;justify-content: space-between;
+    margin-top: 10rem;gap: 60px; margin-right: 5rem;
+}
+.Trafalga{
+    width: 500px;
+    height: auto;
+    margin-right: 2rem;
+}
+.Third-div{
+    display: flex;flex-direction: column;
+    margin-right: 5rem;padding-right: 10rem;
+    gap: 10px;
+}
+h4{
+    font-size: 30px;padding-bottom: 1rem;
+    position: relative;
+}
+h4::after{
+    content: "";
+    width: 45px;
+    height: 2px;
+    display:flex;
+    margin: 20px 0;
+    background-color: #000;
+}
+.Third-hero p{
+    width: 335px; padding-bottom: 2.7rem; font-size: 15px;
+}
+.Third-btn{
+    width: 40%;padding: 13px 15px;
+    border-radius: 999px;background-color: transparent;color: #458FF6;
+    border-color: #458FF6;cursor: pointer;border: 1.5px solid;
+}
+.Third-btn:hover{
+    background-color: #458FF6;color: azure;transition: all 0.3s ease;
+}
+.Fourth-hero{
+    display: flex;margin-top: 15rem;
+    align-items: center; margin-left: 4rem;gap: 4rem;
+}
+.trafalga2{
+    width: 550px;
+    height: auto;
+}
+h5{
+    font-size: 25px;width: 200px;
+    position: relative;
+}
+h5::after{
+    content: "";
+    width: 35px;
+    display: block;
+    height: 2px;
+    background-color: #000;
+    margin: 20px 0;
+}
+.Fourth-hero div{
+    display: flex; flex-direction: column;
+    gap: 10px;margin-bottom: 2rem;
+}
+.fourth-div p{
+    width: 320px;
+    height: auto;
+    font-size: 15px;
+}
+.fourth-btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+    color: #458FF6;
+    justify-content: center;
+    padding: 10px 13px;
+    width: 40%;
+    border-radius: 999px;
+    border-color: #458FF6;
+    background-color: transparent;
+    margin-top: 2rem;
+    border: 1.5px solid;
+    cursor: pointer;
+}
+.fourth-btn:hover{
+    background-color: #458FF6;color: azure;
+}
+.arrow{
+    font-size: 10px;
+    position: relative;
+    line-height: 1px;
+    bottom: 0.9px;
+    font-weight: 1000px;
+}
+.Fourth-hero{
+    position: relative;
+}
+.element2{
+    position: absolute;
+    right: 0; 
+    top: 140.3rem;  
+    
+}
+.Img-sec{
+    display: flex;margin-top: 15rem;align-items: center;
+}
+.testimonies{
+    width: 104%;margin-left: 0.5rem;
+    height: auto;
+}
+.art1{
+    width: 325px;
+}
+.art2{
+    width: 325px;
+}
+.art3{
+    width: 325px;
+}
+.Sixth-sec div{
+    display: flex;
+    align-items: center;margin-top: 4.3rem;margin-left: 1.5rem;
+}
+.six-btn{
+    width: 15%;padding: 10px 15px;
+    border-radius: 999px;
+    background-color: transparent;color: #458FF6;border-color: #458FF6;
+    border: 1.5px solid;
+    margin-left: 27rem;
+    cursor: pointer;
+}
+.six-btn:hover{
+    background-color: #458FF6;color: azure;
+    transition: all 0.3s ease;
+}
+h6{
+    font-size: 30px;margin-left: 20rem;
+    position: relative; 
+}
+h6::after{
+    content: "";
+    width: 45px;
+    height: 2px;
+    background-color: #000;
+    display: block;
+    margin: 17px auto 0;
+    margin-left: 10.5rem;
+
+}
+.Sixth-sec{
+    margin-top: 15rem; 
+}
+.Sixth-sec div{
+    position: relative;
+    z-index: 1;
+}
+.last{
+    position: absolute;
+    bottom: 42rem;
+
+}
+.last2{
+    position: absolute;
+    bottom: 20rem;
+    right: 0;
+    width: 29.3%;
+    opacity: 70%;
+
+}
+body{
+    position: relative;
+}
+.footer{
+    width: 80%;
+    height: auto;
+    position: absolute;
+    left: 9rem;
+}
+footer{
+    margin-top: 15rem;
+}
+
+
+@media( max-width: 768px){
+    body{
+        background-color: antiquewhite; 
+        overflow-x: hidden;padding: 40px 30px;margin: 0;
+        
+    }
+    nav{
+        display:none;
+    }
+    .menu{
+        display: block;
+    }
+    .first-hero{
+        display: flex;flex-direction: column; gap: 20px;
+        text-align: center; align-items: center; margin-top: 8rem;
+    }
+    .img{
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding-bottom: 0%;
+    }
+    .div-hero{
+        padding-bottom: 0%;
+    }
+    .first-hero img{
+        order: -1;
+    }
+    .hero-btn{
+        margin-left: 8.3rem; margin-top: 5rem;width: 40%;
+    }
+    h1{
+        font-size: 18px;margin-left: 13px;
+    }
+    .first-hero p{
+        margin-left: 9px;height: 10px; font-size: 14px;
+    }
+    .Second-header{
+        margin-top: 7rem;
+    }
+    h2{
+        font-size: 18px;
+    }
+    .Second-hero{
+        display: grid;
+        grid-template-columns: 1fr;
+        margin-right: 2.5rem;
+    }
+    .Second-div p{
+        width: 90%;
+        margin-left: 1rem; font-size: 14px;
+    }
+    .Second-btn{
+        margin-left: 7.5rem;
+        width: 40%;
+    }
+    .vector{
+        display: none;
+    }
+    .Third-hero{
+        display: flex;flex-direction: column;
+        justify-content: center;
+    }
+    .Trafalga{
+        width: 350px;
+        height: auto;
+        margin-left: 6.5rem;
+    }
+    .Third-div{
+        flex-direction: column;margin-left: 20rem;
+        text-align: center;align-items: center;
+    }
+    h4::after{
+        margin-left: 5rem;
+    }
+    h4{
+        font-size: 18px;
+    }
+    .Third-hero p{
+        font-size: 14px;
+    }
+    .Fourth-hero{
+        display: flex;
+        flex-direction: column;align-items: center;
+        margin-right: 3rem;
+
+    }
+    .trafalga2{
+        order: -1;width: 350px;
+    }
+    h5{
+        font-size: 16px;width: 100%;
+    }
+    h5::after{
+        margin-left: 9rem;
+    }
+    .fourth-div{
+        align-items: center;text-align: center;
+    }
+    .testimonies{
+        width: 350px;height: auto;margin-left: 1rem;
+    }
+    .Sixth-sec div{
+        display: flx;
+        flex-direction: column;
+        align-items: center;margin-bottom: 1.5rem;
+    }
+    .six-btn{
+        margin-left: 6rem;
+        width: 50%;
+    }
+    .Sixth-sec{
+        align-items: center;
+    }
+    .art1{
+    width: 325px;height: auto;
+    }
+    .art2{
+    width: 325px;height: auto;
+    }
+    .art3{
+    width: 325px;height: auto;
+    }
+    h6{
+        width: 150%;margin-left: 5rem;
+        font-size: 17px;align-items: center;
+    }
+    h6::after{
+        margin-left: 5.8rem;width: 30px;
+    }
+    body{
+        position: relative;
+    }
+    .footer{
+        width: 105%;
+        left: 0rem;
+        position: absolute;
+        height: auto;
+    }
+    .Sixth-sec{
+        position: relative;
+    }
+    .last2{
+        width: 70%;
+        bottom: 26.5rem;
+        left: 9rem;
+    }
+    .last{
+        bottom: 78rem;
+    }
+
+}
